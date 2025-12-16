@@ -17,4 +17,3 @@ SELECT
 FROM joindata
 GROUP BY c_mktsegment
 ORDER BY total_revenue DESC
-LIMIT 1

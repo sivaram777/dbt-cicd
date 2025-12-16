@@ -1,4 +1,3 @@
-
 WITH joindata AS (
     SELECT
         cust.c_custkey,
